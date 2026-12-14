@@ -1,0 +1,590 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+                              APP/SpeedAndDistance.o (__mulqi3)
+d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+                              APP/SpeedAndDistance.o (__mulsi3)
+d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+                              APP/SpeedAndDistance.o (__udivmodsi4)
+d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+                              D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o (exit)
+d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+                              APP/SpeedAndDistance.o (__do_clear_bss)
+
+Allocating common symbols
+Common symbol       size              file
+
+dataCalculated      0x5               APP/SpeedAndDistance.o
+received_data       0x1               MCAL/I2C.o
+
+Discarded input sections
+
+ .data          0x00000000        0x0 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+ .bss           0x00000000        0x0 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+ .text          0x00000000        0x0 APP/SpeedAndDistance.o
+ .data          0x00000000        0x0 APP/SpeedAndDistance.o
+ .bss           0x00000000        0x0 APP/SpeedAndDistance.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text          0x00000000        0x0 MCAL/DIO.o
+ .data          0x00000000        0x0 MCAL/DIO.o
+ .bss           0x00000000        0x0 MCAL/DIO.o
+ .comment       0x00000000       0x31 MCAL/DIO.o
+ .text          0x00000000        0x0 MCAL/EXI.o
+ .data          0x00000000        0x0 MCAL/EXI.o
+ .bss           0x00000000        0x0 MCAL/EXI.o
+ .text          0x00000000        0x0 MCAL/I2C.o
+ .data          0x00000000        0x0 MCAL/I2C.o
+ .bss           0x00000000        0x0 MCAL/I2C.o
+ .text.USI_I2C_init
+                0x00000000       0x1a MCAL/I2C.o
+ .comment       0x00000000       0x31 MCAL/I2C.o
+ COMMON         0x00000000        0x1 MCAL/I2C.o
+ .text          0x00000000        0x0 MCAL/SPI.o
+ .data          0x00000000        0x0 MCAL/SPI.o
+ .bss           0x00000000        0x0 MCAL/SPI.o
+ .text          0x00000000        0x0 MCAL/TIMERS.o
+ .data          0x00000000        0x0 MCAL/TIMERS.o
+ .bss           0x00000000        0x0 MCAL/TIMERS.o
+ .text.TIMER0_OVF_InterruptDisable
+                0x00000000        0x8 MCAL/TIMERS.o
+ .text          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .data          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .bss           0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc   0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+ .text          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .data          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .bss           0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc   0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+ .text          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .data          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .bss           0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+ .text          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00002000         xr
+data             0x00800060         0x00000200         rw !x
+eeprom           0x00810000         0x00000200         rw !x
+fuse             0x00820000         0x00000003         rw !x
+lock             0x00830000         0x00000400         rw !x
+signature        0x00840000         0x00000400         rw !x
+user_signatures  0x00850000         0x00000400         rw !x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+LOAD APP/SpeedAndDistance.o
+LOAD main.o
+LOAD MCAL/DIO.o
+LOAD MCAL/EXI.o
+LOAD MCAL/I2C.o
+LOAD MCAL/SPI.o
+LOAD MCAL/TIMERS.o
+START GROUP
+LOAD d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr25\libm.a
+END GROUP
+START GROUP
+LOAD d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a
+LOAD d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr25\libm.a
+LOAD d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr25\libc.a
+LOAD D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25\libattiny85.a
+END GROUP
+                0x00000000                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00800060]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00002000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x2000
+                [0x00000200]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000200]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000      0x3e2
+ *(.vectors)
+ .vectors       0x00000000       0x1e D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x0000001e                . = ALIGN (0x2)
+                0x0000001e                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x0000001e        0x0 linker stubs
+ *(.trampolines*)
+                0x0000001e                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+                0x0000001e                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x0000001e                __ctors_start = .
+ *(.ctors)
+                0x0000001e                __ctors_end = .
+                0x0000001e                __dtors_start = .
+ *(.dtors)
+                0x0000001e                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x0000001e        0x0 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+                0x0000001e                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x0000001e        0xc D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x0000002a       0x10 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_clear_bss.o)
+                0x0000002a                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x0000003a        0x4 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+ *(.init9)
+ *(.text)
+ .text          0x0000003e        0x2 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+                0x0000003e                __vector_1
+                0x0000003e                __vector_12
+                0x0000003e                __bad_interrupt
+                0x0000003e                __vector_6
+                0x0000003e                __vector_3
+                0x0000003e                __vector_11
+                0x0000003e                __vector_13
+                0x0000003e                __vector_7
+                0x0000003e                __vector_4
+                0x0000003e                __vector_9
+                0x0000003e                __vector_8
+                0x0000003e                __vector_10
+                0x00000040                . = ALIGN (0x2)
+ *(.text.*)
+ .text.ISR_CyclesCalculations
+                0x00000040       0x64 APP/SpeedAndDistance.o
+                0x00000040                ISR_CyclesCalculations
+ .text.ISR_SPI_SendDataArray
+                0x000000a4       0x28 APP/SpeedAndDistance.o
+                0x000000a4                ISR_SPI_SendDataArray
+ .text.SpeedAndDistance_Init
+                0x000000cc        0xc APP/SpeedAndDistance.o
+                0x000000cc                SpeedAndDistance_Init
+ .text.DISTANCE_TRAVELLED
+                0x000000d8       0x36 APP/SpeedAndDistance.o
+                0x000000d8                DISTANCE_TRAVELLED
+ .text.VEHICLE_SPEED
+                0x0000010e       0x14 APP/SpeedAndDistance.o
+                0x0000010e                VEHICLE_SPEED
+ .text.COMMUNICATION_StartSendDataToNano
+                0x00000122       0x18 APP/SpeedAndDistance.o
+                0x00000122                COMMUNICATION_StartSendDataToNano
+ .text.SpeedAndDistance_Calculations
+                0x0000013a       0x5a APP/SpeedAndDistance.o
+                0x0000013a                SpeedAndDistance_Calculations
+ .text.startup.main
+                0x00000194       0x16 main.o
+                0x00000194                main
+ .text.EXI_Init
+                0x000001aa        0xe MCAL/EXI.o
+                0x000001aa                EXI_Init
+ .text.ISR_EXI_Calculations_SetCallBack
+                0x000001b8        0xa MCAL/EXI.o
+                0x000001b8                ISR_EXI_Calculations_SetCallBack
+ .text.__vector_2
+                0x000001c2       0x52 MCAL/EXI.o
+                0x000001c2                __vector_2
+ .text.SPI_Init
+                0x00000214       0x18 MCAL/SPI.o
+                0x00000214                SPI_Init
+ .text.SPI_SendData
+                0x0000022c        0x4 MCAL/SPI.o
+                0x0000022c                SPI_SendData
+ .text.ISR_SPI_Communication_SetCallBack
+                0x00000230        0xa MCAL/SPI.o
+                0x00000230                ISR_SPI_Communication_SetCallBack
+ .text.__vector_14
+                0x0000023a       0x52 MCAL/SPI.o
+                0x0000023a                __vector_14
+ .text.TIMER0_Init
+                0x0000028c       0x26 MCAL/TIMERS.o
+                0x0000028c                TIMER0_Init
+ .text.TIMER0_OVF_InterruptEnable
+                0x000002b2        0x8 MCAL/TIMERS.o
+                0x000002b2                TIMER0_OVF_InterruptEnable
+ .text.TIMER0_SetInterrupt_ms
+                0x000002ba       0x1e MCAL/TIMERS.o
+                0x000002ba                TIMER0_SetInterrupt_ms
+ .text.__vector_5
+                0x000002d8       0x7e MCAL/TIMERS.o
+                0x000002d8                __vector_5
+ .text.libgcc.mul
+                0x00000356       0x12 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulqi3.o)
+                0x00000356                __mulqi3
+ .text.libgcc.mul
+                0x00000368       0x32 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_mulsi3.o)
+                0x00000368                __mulsi3
+                0x0000036c                __mulsi3_helper
+ .text.libgcc.div
+                0x0000039a       0x44 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_udivmodsi4.o)
+                0x0000039a                __udivmodsi4
+                0x000003de                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x000003de        0x0 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+                0x000003de                _exit
+                0x000003de                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x000003de        0x4 d:/programs/microchip studio/setup/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr25\libgcc.a(_exit.o)
+ *(.fini0)
+                0x000003e2                _etext = .
+
+.data           0x00800060        0x0 load address 0x000003e2
+                [!provide]                PROVIDE (__data_start, .)
+ *(.data)
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ *(.gnu.linkonce.r*)
+                0x00800060                . = ALIGN (0x2)
+                0x00800060                _edata = .
+                [!provide]                PROVIDE (__data_end, .)
+
+.bss            0x00800060       0x21
+                0x00800060                PROVIDE (__bss_start, .)
+ *(.bss)
+ *(.bss*)
+ .bss.idxArray  0x00800060        0x1 APP/SpeedAndDistance.o
+ .bss.allcycles
+                0x00800061        0x4 APP/SpeedAndDistance.o
+ .bss.cycles    0x00800065        0x4 APP/SpeedAndDistance.o
+ .bss.trigger_counter
+                0x00800069        0x1 APP/SpeedAndDistance.o
+ .bss.present_distance
+                0x0080006a        0x4 APP/SpeedAndDistance.o
+ .bss.past_distance
+                0x0080006e        0x4 APP/SpeedAndDistance.o
+ .bss.PCINT0_Fptr
+                0x00800072        0x2 MCAL/EXI.o
+ .bss.SPI_Fptr  0x00800074        0x2 MCAL/SPI.o
+ .bss.counter.1653
+                0x00800076        0x2 MCAL/TIMERS.o
+ .bss.Fptr_timer0
+                0x00800078        0x2 MCAL/TIMERS.o
+ .bss.NofOverFlowtimer0
+                0x0080007a        0x2 MCAL/TIMERS.o
+ *(COMMON)
+ COMMON         0x0080007c        0x5 APP/SpeedAndDistance.o
+                0x0080007c                dataCalculated
+                0x00800081                PROVIDE (__bss_end, .)
+                0x000003e2                __data_load_start = LOADADDR (.data)
+                0x000003e2                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800081        0x0
+                [!provide]                PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                PROVIDE (__noinit_end, .)
+                0x00800081                _end = .
+                [!provide]                PROVIDE (__heap_start, .)
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x30
+ *(.comment)
+ .comment       0x00000000       0x30 APP/SpeedAndDistance.o
+                                 0x31 (size before relaxing)
+ .comment       0x00000030       0x31 main.o
+ .comment       0x00000030       0x31 MCAL/EXI.o
+ .comment       0x00000030       0x31 MCAL/SPI.o
+ .comment       0x00000030       0x31 MCAL/TIMERS.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x3c D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0x420
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x420 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+
+.debug_abbrev   0x00000000      0x3e8
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x3e8 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+
+.debug_line     0x00000000       0xf2
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0xf2 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x169
+ *(.debug_str)
+ .debug_str     0x00000000      0x169 D:/PROGRAMS/Microchip Studio/setup/7.0/Packs/atmel/ATtiny_DFP/1.10.348/gcc/dev/attiny85/avr25/crtattiny85.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(RacingTeam_ATtiny85.elf elf32-avr)
+LOAD linker stubs
